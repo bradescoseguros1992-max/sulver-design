@@ -1,0 +1,7 @@
+name = "sulver-design"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-23"
+
+[[kv_namespaces]]
+binding = "SULVER_KV"
+id = "316e2fc6c19f489da559125e4134f2ae"

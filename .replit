@@ -1,0 +1,31 @@
+modules = ["nodejs-24", "php-8.2", "python-base-3.13"]
+
+[deployment]
+router = "application"
+deploymentTarget = "autoscale"
+
+[deployment.postBuild]
+args = ["pnpm", "store", "prune"]
+env = { "CI" = "true" }
+
+[workflows]
+runButton = "Project"
+
+[agent]
+stack = "PNPM_WORKSPACE"
+expertMode = true
+
+[postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+SUPABASE_PROJECT_ID = "lnylkuaojzjasampvcyj"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_YKY94eCcbGFa8H60T2aCQw_TnqzABq3"
+SUPABASE_URL = "https://c--1e6fe175-5a08-4edc-8f2d-2bf013d24bc4-prod.lovable.cloud"
+VITE_SUPABASE_PROJECT_ID = "lnylkuaojzjasampvcyj"
+VITE_SUPABASE_PUBLISHABLE_KEY = "sb_publishable_YKY94eCcbGFa8H60T2aCQw_TnqzABq3"
+VITE_SUPABASE_URL = "https://c--1e6fe175-5a08-4edc-8f2d-2bf013d24bc4-prod.lovable.cloud"
+SULVER_ADMIN_EMAIL = "augustosulver@gmail.com"
